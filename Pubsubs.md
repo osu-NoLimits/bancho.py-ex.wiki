@@ -31,7 +31,8 @@
 ```json
 { 
   "id": 3,
-  "userId": 3
+  "userId": 3,
+  "reason": "isn't a bad guy"
 }
 ```
 `The userId is the admin that is restricting the player`
