@@ -8,3 +8,15 @@
   "frozen": true
 }
 ```
+
+**channel**: `restrict`
+* _accepts:_
+```json
+{ 
+  "id": 3,
+  "userId": 3,
+  "reason": "the owner cheats"
+}
+```
+`The userId is the admin that is restricting the player`
+
