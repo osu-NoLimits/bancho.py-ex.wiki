@@ -1,4 +1,6 @@
 
+***
+
 **channel**: `rank`
 * _accepts:_
 ```json
@@ -8,6 +10,8 @@
   "frozen": true
 }
 ```
+
+***
 
 **channel**: `restrict`
 * _accepts:_
@@ -20,3 +24,17 @@
 ```
 `The userId is the admin that is restricting the player`
 
+***
+
+**channel**: `unrestrict`
+* _accepts:_
+```json
+{ 
+  "id": 3,
+  "userId": 3
+}
+```
+`The userId is the admin that is restricting the player`
+
+
+***
