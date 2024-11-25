@@ -37,5 +37,50 @@
 ```
 `The userId is the admin that is restricting the player`
 
+***
+
+**channel**: `alert_all`
+* _accepts:_
+```json
+{ 
+  "message": "Test"
+}
+```
+
+***
+
+**channel**: `givedonator`
+* _accepts:_
+```json
+{ 
+  "id": 3,
+  "duration": "1w"
+}
+```
+`Durations: (s/h/m/d/w)`
+
+***
+
+**channel**: `addpriv`
+* _accepts:_
+```json
+{ 
+  "id": 3,
+  "privs": ["admin", "developer"]
+}
+```
+`Privs: normal, verified, whitelisted, supporter, premium, alumni, tournament, nominator, mod, admin, developer`
+
+***
+
+**channel**: `removepriv`
+* _accepts:_
+```json
+{ 
+  "id": 3,
+  "privs": ["admin", "developer"]
+}
+```
+`Privs: normal, verified, whitelisted, supporter, premium, alumni, tournament, nominator, mod, admin, developer`
 
 ***
