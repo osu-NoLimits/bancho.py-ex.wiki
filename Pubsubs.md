@@ -39,6 +39,17 @@
 
 ***
 
+**channel**: `wipe`
+* _accepts:_
+```json
+{ 
+  "id": 3,
+  "mode": 0
+}
+```
+
+
+***
 **channel**: `alert_all`
 * _accepts:_
 ```json
