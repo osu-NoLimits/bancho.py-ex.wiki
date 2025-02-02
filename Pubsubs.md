@@ -1,3 +1,37 @@
+***
+
+**channel**: `ex:submit` **NEW**
+* _sends:_
+```json
+{
+  "id": 219154,
+  "mode": 0,
+  "mods": 88,
+  "pp": 221283.124,
+  "sr": 90.73485416518942,
+  "score": 88845,
+  "max_combo": 3,
+  "acc": 2.158273381294964,
+  "n300": 3,
+  "n100": 0,
+  "n50": 0,
+  "nmiss": 136,
+  "ngeki": 1,
+  "nkatu": 0,
+  "grade": 1,
+  "passed": false,
+  "perfect": false,
+  "status": 0,
+  "client_time": "2025-02-02T11:10:58",
+  "server_time": "2025-02-02T11:10:57.000379",
+  "time_elapsed": 54540,
+  "client_flags": 0,
+  "client_checksum": "EXAMPLE",
+  "rank": null,
+  "beatmap_id": 372245,
+  "player_id": 1316
+}
+```
 
 ***
 
