@@ -35,6 +35,24 @@
 
 ***
 
+**channel**: `ex:map_status_change` **NEW**
+* _sends:_
+```json
+{
+  "map_ids": [
+    4840847,
+    4888854,
+    4892923,
+    4894589,
+    4918951
+  ],
+  "ranktype": "set",
+  "type": "love"
+}
+```
+
+***
+
 **channel**: `rank`
 * _accepts:_
 ```json
